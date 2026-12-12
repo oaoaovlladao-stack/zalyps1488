@@ -1,4 +1,0 @@
-requests
-Pillow
-pyTelegramBotAPI
-mss
